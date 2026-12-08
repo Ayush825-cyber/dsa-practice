@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Ayush825-cyber/dsa-practice/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Ayush825-cyber/dsa-practice/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Ayush825-cyber/dsa-practice/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Ayush825-cyber/dsa-practice/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -36,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Ayush825-cyber/dsa-practice/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/Ayush825-cyber/dsa-practice/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
